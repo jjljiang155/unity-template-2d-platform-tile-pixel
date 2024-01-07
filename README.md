@@ -7,7 +7,7 @@
 * Tilemap
 * Pixel art
 * Frame-based animation
-* Unity 2021.3.2f1
+* Unity 2022.3.16f1
 
 ## Credits
 
